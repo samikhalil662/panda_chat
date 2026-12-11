@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
 import { toast } from "sonner";
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import { MessageSquare } from "lucide-react";
 
 export function SignInPage() {
@@ -49,6 +49,8 @@ export function SignInPage() {
               <Input
                 type="email"
                 placeholder="Email"
+                aria-label="Email"
+                autoComplete="email"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 disabled={loading}
@@ -58,6 +60,8 @@ export function SignInPage() {
               <Input
                 type="password"
                 placeholder="Password"
+                aria-label="Password"
+                autoComplete="current-password"
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 disabled={loading}
@@ -74,13 +78,9 @@ export function SignInPage() {
             </Button>
             <div className="text-sm text-muted-foreground text-center">
               Don't have an account?{" "}
-              <Button 
-                variant="link" 
-                className="p-0 h-auto font-normal" 
-                onClick={() => navigate("/signup")}
-              >
+              <Link to="/signup" className="text-primary hover:underline">
                 Sign up
-              </Button>
+              </Link>
             </div>
           </CardFooter>
         </form>
