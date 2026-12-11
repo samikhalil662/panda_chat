@@ -38,16 +38,16 @@
 
 ### Prerequisites
 
-- Node.js (v14 or higher)
+- Node.js 20 or later
 - npm or bun package manager
-- Firebase account
+- A Firebase project with Email/Password Authentication and Realtime Database enabled
 
 ### Installation
 
 1️⃣ Clone the repository:
 ```bash
-git clone https://github.com/Razee4315/pandachat.git
-cd pandachat
+git clone https://github.com/samikhalil662/panda_chat.git
+cd panda_chat
 ```
 
 2️⃣ Install dependencies:
@@ -67,6 +67,8 @@ npm run dev
 # or
 bun run dev
 ```
+
+Open `http://localhost:8080` if the browser does not open automatically.
 
 ## 🔧 Environment Setup
 
