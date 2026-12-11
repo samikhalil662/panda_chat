@@ -13,6 +13,7 @@ import { FriendsPage } from "./pages/FriendsPage";
 import { Spinner } from "@/components/ui/spinner";
 import { ErrorBoundary } from "@/components/ErrorBoundary";
 import { Toaster } from "@/components/ui/toaster";
+import { Toaster as SonnerToaster } from "@/components/ui/sonner";
 
 const queryClient = new QueryClient();
 
@@ -102,6 +103,7 @@ const App = () => (
             </div>
           </Router>
           <Toaster />
+          <SonnerToaster />
         </TooltipProvider>
       </AuthProvider>
     </QueryClientProvider>
