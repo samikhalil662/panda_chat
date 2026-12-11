@@ -110,21 +110,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - Use environment variables for secrets
 - Report security vulnerabilities via [GitHub issues](https://github.com/Razee4315/pandachat/issues)
 
-## 👨‍💻 Author
-
-<img src="https://github.com/Razee4315.png" alt="Saqlain" width="100" style="border-radius: 50%;"/>
-
-**Saqlain** 
-- GitHub: [@Razee4315](https://github.com/Razee4315)
-- Email: [saqlainrazee@gmail.com](mailto:saqlainrazee@gmail.com)
-
-## 📝 Contact
-
-Have questions? Feel free to reach out:
-- Email: [saqlainrazee@gmail.com](mailto:saqlainrazee@gmail.com)
-- GitHub Issues: [Create an issue](https://github.com/Razee4315/pandachat/issues)
-- Discussions: [Join the conversation](https://github.com/Razee4315/pandachat/discussions)
-
 ## 🌟 Show your support
 
 Give a ⭐️ if this project helped you!
